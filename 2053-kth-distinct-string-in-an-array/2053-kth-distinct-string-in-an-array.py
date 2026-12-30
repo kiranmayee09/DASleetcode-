@@ -1,15 +1,16 @@
+from collections import Counter
+
 class Solution:
     def kthDistinct(self, arr: list[str], k: int) -> str:
-        freq = {}
+        freq = Counter(arr)
 
-        for s in arr:
-            freq[s] = freq.get(s, 0) + 1
+        distinct = []
 
         for s in arr:
             if freq[s] == 1:
-                k -= 1
+                distinct.append(s)
 
-                if k == 0:
-                    return s
-        
+        if len(distinct) >= k:
+            return distinct[k - 1]
+
         return ""
