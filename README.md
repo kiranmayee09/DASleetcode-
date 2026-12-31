@@ -118,6 +118,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0207-course-schedule](https://github.com/kiranmayee09/DASleetcode-/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/kiranmayee09/DASleetcode-/tree/master/0210-course-schedule-ii) |
 | [0802-find-eventual-safe-states](https://github.com/kiranmayee09/DASleetcode-/tree/master/0802-find-eventual-safe-states) |
+| [1791-find-center-of-star-graph](https://github.com/kiranmayee09/DASleetcode-/tree/master/1791-find-center-of-star-graph) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/kiranmayee09/DASleetcode-/tree/master/3898-find-the-degree-of-each-vertex) |
 ## Topological Sort
 |  |
