@@ -1,6 +1,14 @@
 class Solution:
     def findCenter(self, edges: list[list[int]]) -> int:
-        a, b = edges[0]
+        """ a, b = edges[0]
         if a in edges[1]:
             return a
-        return b
+        return b """
+
+        freq = {}
+
+        for u, v in edges:
+            freq[u] = freq.get(u, 0) + 1
+            freq[v] = freq.get(v, 0) + 1
+
+        return max(freq, key=freq.get)
