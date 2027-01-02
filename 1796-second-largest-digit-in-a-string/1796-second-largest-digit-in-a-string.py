@@ -12,7 +12,7 @@ class Solution:
         if len(digits) >= 2:
             return digits[1]
         
-        return -1 """
+        return -1 
 
         digits = set()
 
@@ -25,4 +25,20 @@ class Solution:
         if len(digits) < 2:
             return -1
         
-        return digits[1]
+        return digits[1] """
+
+        first = -1
+        second = -1
+
+        for ch in s:
+            if ch.isdigit():
+                num = int(ch)
+
+                if num > first:
+                    second = first
+                    first = num
+
+                elif num < first and num > second:
+                    second = num
+
+        return second
