@@ -25,7 +25,7 @@ class Solution:
         if len(digits) < 2:
             return -1
         
-        return digits[1] """
+        return digits[1] 
 
         first = -1
         second = -1
@@ -41,4 +41,11 @@ class Solution:
                 elif num < first and num > second:
                     second = num
 
-        return second
+        return second """
+
+        digits = sorted(set(int(ch) for ch in s if ch.isdigit()))
+
+        if len(digits) < 2:
+            return -1
+        
+        return digits[-2]
